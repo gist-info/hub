@@ -1,0 +1,28 @@
+*{box-sizing:border-box; font-family:Segoe UI, Arial;}
+
+body{margin:0; background:#0f1f1a; color:#fff;}
+header{background:#6a0f14; padding:15px 25px; display:flex; justify-content:space-between; align-items:center;}
+header h2{margin:0;}
+button{background:#1f7a4d; color:white; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:600;}
+button:hover{opacity:0.9}
+
+/* LOGIN */
+.login-body{display:flex; justify-content:center; align-items:center; height:100vh;}
+.login-card{background:#132922; padding:40px; border-radius:15px; width:320px; text-align:center; box-shadow:0 0 25px rgba(0,0,0,0.6);}
+.login-card h1{margin:0;color:#8fd9b6;}
+.login-card p{font-size:14px;margin-bottom:25px;}
+input, select{width:100%; padding:12px; margin:8px 0; border-radius:8px; border:none;}
+
+/* SECTION */
+.section-container{background:#132922; margin:80px auto; padding:40px; width:360px; border-radius:15px; text-align:center;}
+
+/* STUDENTS */
+.main-container{display:flex; gap:20px; padding:20px;}
+.seating-panel{width:35%; background:#132922; padding:15px; border-radius:15px; height:80vh; overflow-y:auto;}
+.seat{background:#1f7a4d; margin:6px 0; padding:10px; border-radius:8px; cursor:pointer; text-align:center; font-weight:600;}
+.seat:hover{background:#2fa06a}
+.info-panel{width:65%; background:#132922; padding:25px; border-radius:15px;}
+.calendar{display:grid; grid-template-columns:repeat(7,1fr); gap:6px; margin-top:15px;}
+.day{background:#1a3b30; padding:10px; text-align:center; border-radius:6px; cursor:pointer;}
+.day:hover{background:#255c47}
+.absent{background:#b1121b !important;}
